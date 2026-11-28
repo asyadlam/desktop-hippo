@@ -3,7 +3,7 @@
 A tiny native macOS desktop pet: a little purple hippo who wanders your screen, brings you notes and memes, and occasionally steals your mouse.
 
 <img width="1280" height="720" alt="preview" src="https://github.com/user-attachments/assets/70aa5501-aff3-4fd4-bf0c-d9b37e247984" />
-[![Click here for the video(docs/preview.jpg)](https://asyadlam.github.io/images/desktop-hippo-preview.mp4)
+[![Click here for the video](docs/preview.jpg)](https://asyadlam.github.io/images/desktop-hippo-preview.mp4)
 
 More about the project on [my website](https://asyadlam.github.io/#three).
 
