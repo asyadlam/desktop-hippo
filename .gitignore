@@ -1,0 +1,9 @@
+# Mac and Xcode clutter
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Built app (the build script makes it, so it doesn't need to be saved)
+*.app
